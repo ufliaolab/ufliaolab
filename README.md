@@ -1,4 +1,5 @@
 # Liao Lab Research Overview
+<img src="ufcgrc.jpg" alt="ufcgrc" width="100%">
 
 This repository provides a concise overview of the research focus and scientific direction of work in the Liao Lab. The lab studies the intersection of oncogenic signaling, cancer metabolism, and epigenetics, with an emphasis on developing new therapeutic strategies.
 
